@@ -33,7 +33,7 @@ const Calendar: FC<{events: CalendarEvent[]} > = ({events}) => {
     <div className="mt-4 rounded-xl bg-zLightGray p-4">
       <div className="flex items-center justify-between rounded-md bg-zBlack px-4 py-3">
         <h3 className="text-sm font-bold uppercase tracking-wide text-zWhite">
-          Zaloonens kalender(Demo)
+          Zaloonens kalender
         </h3>
         <div className="flex gap-1">
           <button
@@ -86,14 +86,6 @@ const Calendar: FC<{events: CalendarEvent[]} > = ({events}) => {
                     {event.location}
                   </p>
                 </div>
-                <Link
-                  className="shrink-0 rounded-md bg-zBrown px-3 py-1.5 text-xs font-semibold text-zWhite hover:bg-opacity-80"
-                  href={ZALOONEN_CALENDAR_URL}
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Mer info
-                </Link>
               </div>
             ))}
         </div>
