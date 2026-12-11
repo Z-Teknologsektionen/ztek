@@ -18,7 +18,8 @@ export const CustomNavigationMenuLink: FC<
       active={pathname == href}
       className={cn(
         navigationMenuTriggerStyle(),
-        "border-0 dark:bg-transparent",
+        "rounded-full border border-zWhite/15 bg-zWhite/10 px-4 py-2 text-zWhite/80 shadow-sm transition hover:bg-zWhite/20 hover:text-zWhite focus:bg-zWhite/20 focus:text-zWhite data-[active]:bg-zWhite/20 data-[state=open]:bg-zWhite/20",
+        pathname === href && "bg-zWhite/20 text-zWhite",
       )}
       asChild
     >
